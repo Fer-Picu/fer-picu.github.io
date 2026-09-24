@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#11151c" />
+    <meta
+      name="description"
+      content="Fernando Piaggi. Backend Engineer and Tech Lead. Python, APIs, integrations and end-to-end system diagnosis."
+    />
+    <meta
+      property="og:title"
+      content="Fernando Piaggi — Backend & Integrations"
+    />
+    <meta
+      property="og:description"
+      content="Projects, experience and engineering decisions. Python, APIs and systems that connect business processes."
+    />
+    <meta property="og:type" content="website" />
+    <title>Fernando Piaggi — Backend & Integrations</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="wordmark" href="#home" aria-label="Fernando Piaggi, home"
+        >FP<span aria-hidden="true">.</span></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a><a href="#experience">Experience</a
+        ><a href="#technologies">Technologies</a
+        ><a href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main id="content">
+      <section class="hero wrap" id="home" aria-labelledby="title">
+        <div class="hero-copy">
+          <p class="eyebrow">Fernando Piaggi / Backend Engineer & Tech Lead</p>
+          <h1 id="title">
+            Understand the system.<br /><span>Solve the problem.</span>
+          </h1>
+          <p class="intro">
+            I build backends and integrations with Python. I connect APIs, data
+            and business processes, tracing problems across the system to build
+            maintainable solutions.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#projects"
+              >Explore projects <span aria-hidden="true">↓</span></a
+            ><a class="text-link" href="https://github.com/Fer-Picu"
+              >GitHub profile <span aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+        <aside
+          class="system-map"
+          aria-label="Connected areas of work: APIs, business rules, data, messaging and observability"
+        >
+          <div class="map-top">
+            <span>THE SYSTEM VIEW</span><span aria-hidden="true">01 — 05</span>
+          </div>
+          <ol class="map-nodes">
+            <li>
+              <span class="node-number">01</span>
+              <div>
+                <strong>APIs & integrations</strong
+                ><span>Clear contracts between systems</span>
+              </div>
+            </li>
+            <li>
+              <span class="node-number">02</span>
+              <div>
+                <strong>Business rules</strong
+                ><span>Behavior and authorization</span>
+              </div>
+            </li>
+            <li>
+              <span class="node-number">03</span>
+              <div>
+                <strong>Persistence</strong
+                ><span>Data identity and consistency</span>
+              </div>
+            </li>
+            <li>
+              <span class="node-number">04</span>
+              <div>
+                <strong>Messaging & workflows</strong
+                ><span>Coordination, failures and recovery</span>
+              </div>
+            </li>
+            <li>
+              <span class="node-number">05</span>
+              <div>
+                <strong>Observability</strong
+                ><span>Evidence for diagnosis</span>
+              </div>
+            </li>
+          </ol>
+          <p class="map-footer">
+            From symptom to cause. From cause to solution.
+          </p>
+        </aside>
+      </section>
+      <section
+        class="section wrap"
+        id="projects"
+        aria-labelledby="projects-title"
+      >
+        <div class="section-heading">
+          <p class="eyebrow">01 / Selected projects</p>
+          <h2 id="projects-title">Real problems. Thoughtful engineering.</h2>
+          <p>
+            Two projects that show how I design systems, connect tools and make
+            engineering decisions.
+          </p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-index">P.01</span
+              ><span class="category">Integrations & data</span>
+            </div>
+            <h3>PulseBoard</h3>
+            <p class="project-subtitle">
+              Jira and GitHub activity, in one place.
+            </p>
+            <p>
+              A synchronization engine and tracking interface for issues,
+              comments and development activity, keeping context connected
+              across tools.
+            </p>
+            <div
+              class="flow"
+              aria-label="Data flow: Jira and GitHub, synchronization, PostgreSQL, PulseBoard"
+            >
+              <span>Jira + GitHub</span><b aria-hidden="true">→</b
+              ><span>Sync</span><b aria-hidden="true">→</b
+              ><span>PostgreSQL</span><b aria-hidden="true">→</b><span>UI</span>
+            </div>
+            <ul class="tags" aria-label="PulseBoard technologies">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>SQLAlchemy</li>
+              <li>PostgreSQL</li>
+              <li>React</li>
+            </ul>
+            <details>
+              <summary>
+                Decisions & scope <span aria-hidden="true">+</span>
+              </summary>
+              <div class="case-body">
+                <h4>The challenge</h4>
+                <p>
+                  Rerunning syncs, handling changes to visible identifiers and
+                  distinguishing partial query results from deleted records.
+                </p>
+                <h4>The approach</h4>
+                <p>
+                  Resource-scoped cursors, reconciliation through stable
+                  identity and handling of temporary provider errors.
+                </p>
+                <h4>Scope</h4>
+                <p>
+                  In development. A demo with synthetic data and a public
+                  repository are being prepared.
+                </p>
+              </div>
+            </details>
+          </article>
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-index">P.02</span
+              ><span class="category">Personal tool</span>
+            </div>
+            <h3>asit-ia</h3>
+            <p class="project-subtitle">From voice to text, on Linux.</p>
+            <p>
+              A dictation tool that connects audio capture, voice activity
+              detection and local transcription with whisper.cpp, delivering the
+              result to the clipboard.
+            </p>
+            <div
+              class="flow"
+              aria-label="Processing flow: audio, voice activity detection, Whisper, text"
+            >
+              <span>Audio</span><b aria-hidden="true">→</b><span>VAD</span
+              ><b aria-hidden="true">→</b><span>Whisper</span
+              ><b aria-hidden="true">→</b><span>Text</span>
+            </div>
+            <ul class="tags" aria-label="asit-ia technologies">
+              <li>Python</li>
+              <li>Linux</li>
+              <li>whisper.cpp</li>
+              <li>WebRTC VAD</li>
+            </ul>
+            <details>
+              <summary>
+                Decisions & scope <span aria-hidden="true">+</span>
+              </summary>
+              <div class="case-body">
+                <h4>The challenge</h4>
+                <p>
+                  Bringing dictation into the desktop while managing the full
+                  capture, processing and text output lifecycle.
+                </p>
+                <h4>The approach</h4>
+                <p>
+                  Local processing, silence trimming and system tool
+                  orchestration in Python. Whisper provides the transcription
+                  engine; this project connects the pieces into a desktop
+                  workflow.
+                </p>
+                <h4>Scope</h4>
+                <p>
+                  A personal Linux tool that requires a local model and system
+                  dependencies. A demo and a public repository are being
+                  prepared.
+                </p>
+              </div>
+            </details>
+          </article>
+        </div>
+      </section>
+      <section
+        class="section wrap experience"
+        id="experience"
+        aria-labelledby="experience-title"
+      >
+        <div class="section-heading">
+          <p class="eyebrow">02 / Experience</p>
+          <h2 id="experience-title">An end-to-end perspective.</h2>
+        </div>
+        <div class="experience-content">
+          <div class="role">
+            <span class="role-marker" aria-hidden="true"></span>
+            <div>
+              <p class="eyebrow">Backend development & technical leadership</p>
+              <h3>Integration systems</h3>
+              <p class="role-context">
+                Experience across VUCE / DAI and Clarika–Sidom
+              </p>
+            </div>
+          </div>
+          <p>
+            I work on systems where the backend, interface, database and
+            external services need to behave consistently. My focus is
+            understanding the full path of an operation and addressing the root
+            cause of a problem.
+          </p>
+          <div class="experience-points">
+            <div>
+              <h4>Integrate</h4>
+              <p>
+                APIs, messaging and automation built around business rules and
+                contracts between systems.
+              </p>
+            </div>
+            <div>
+              <h4>Diagnose</h4>
+              <p>
+                Tracing operations across components, checking logs against data
+                and validating actual behavior.
+              </p>
+            </div>
+            <div>
+              <h4>Enable continuity</h4>
+              <p>
+                Documenting decisions and evidence so solutions remain
+                maintainable and the team can move forward.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="section wrap"
+        id="technologies"
+        aria-labelledby="technologies-title"
+      >
+        <div class="section-heading">
+          <p class="eyebrow">03 / Technologies</p>
+          <h2 id="technologies-title">The right tools for the problem.</h2>
+        </div>
+        <div class="tech-grid">
+          <div class="tech-group">
+            <span class="tech-number">01</span>
+            <h3>Backend & data</h3>
+            <p>
+              Python · FastAPI · SQLAlchemy<br />MySQL · PostgreSQL · REST APIs
+            </p>
+          </div>
+          <div class="tech-group">
+            <span class="tech-number">02</span>
+            <h3>Integration & operations</h3>
+            <p>RabbitMQ · RPA · Docker<br />Linux · Grafana · Git</p>
+          </div>
+          <div class="tech-group">
+            <span class="tech-number">03</span>
+            <h3>Interface & tooling</h3>
+            <p>React · TypeScript<br />whisper.cpp · Automation</p>
+          </div>
+        </div>
+      </section>
+      <section
+        class="contact wrap"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <p class="eyebrow">04 / Contact</p>
+        <div class="contact-content">
+          <div>
+            <h2 id="contact-title">Let’s talk.</h2>
+            <p>
+              Backend, integrations and problems that need a system-wide
+              perspective.
+            </p>
+          </div>
+          <div class="contact-links">
+            <a
+              class="button"
+              href="https://www.linkedin.com/in/fernando-piaggi/"
+              >Connect on LinkedIn <span aria-hidden="true">↗</span></a
+            ><a class="text-link" href="https://github.com/Fer-Picu"
+              >Explore GitHub <span aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <span>Fernando Piaggi</span><span>Backend · Integrations · Systems</span
+      ><a href="#home">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
