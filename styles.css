@@ -467,6 +467,44 @@ footer {
   font-size: 0.8125rem;
   color: var(--muted);
 }
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.4rem;
+  margin-bottom: 1.5rem;
+}
+.demo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 2rem;
+}
+.demo-grid h3 {
+  font-size: 1.3rem;
+}
+.demo-grid p {
+  color: var(--muted);
+}
+.demo-grid audio {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+.demo-note {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+.demo-grid blockquote {
+  margin: 0;
+  padding: 1.4rem 1.6rem;
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+}
+@media (max-width: 720px) {
+  .demo-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
 @media (min-width: 1000px) {
   .project-card > p:not(.project-subtitle) {
     min-height: 6.8rem;

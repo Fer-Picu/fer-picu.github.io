@@ -5,7 +5,8 @@ Personal backend engineering and integrations portfolio for GitHub Pages.
 ## Content
 
 - Profile and engineering approach.
-- PulseBoard and asit-ia: problem, approach and current scope.
+- Asist AI and PulseBoard: problem, approach and current scope.
+- Asist AI audio demo: synthetic speech, observed transcription and reproducibility links.
 - Experience with integration systems.
 - Technologies and LinkedIn / GitHub contact links.
 
@@ -21,6 +22,6 @@ Publish the `main` branch from the repository root using **Settings â†’ Pages â†
 
 ## Editorial scope
 
-No unverified employment dates, years of experience or production metrics are included. Project descriptions state that their public repositories and demos are in preparation. No employer source code or internal data is included.
+No unverified employment dates, years of experience or production metrics are included. Asist AI links to its public repository and a recorded synthetic-input demo; PulseBoard remains in preparation. No employer source code or internal data is included.
 
 Replace the preparation notices with verified repository and demo links when each project is ready. Add dates and measured outcomes only after verification.
