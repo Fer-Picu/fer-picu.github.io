@@ -18,3 +18,11 @@ Preview: `python3 -m http.server 18731 --bind 127.0.0.1`
 Publishing is blocked by authentication: both the CLI and connector currently
 lack write permission to Fer-Picu/fer-picu.github.io. Do not publish under the
 other authenticated account. No remote changes were made for this revision.
+
+December 9 revision: all six roles expanded. Fernando confirmed Docker at EXO,
+OpenShift/Kubernetes at Gire, AWS at the government and Clarika as a subsequent
+Tech Lead Backend role. Exact transition dates remain pending; the longer resume
+explicitly labels the Clarika start year an assumption. Those dates are omitted.
+Scrum/Jira at Mobile Computing were tentative and remain unassigned to that role.
+Cloud Quest, Scrum Master and Agile Coach use their resume names without invented
+issuers, IDs, dates or verification links.

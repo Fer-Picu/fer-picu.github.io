@@ -1,27 +1,25 @@
-# Fernando Piaggi — Portfolio
+# Fernando Piaggi — CV and portfolio
 
-Personal backend engineering and integrations portfolio for GitHub Pages.
+Spanish professional portfolio for https://fer-picu.github.io.
 
 ## Content
 
-- Profile and engineering approach.
-- Asist AI and PulseBoard: problem, approach and current scope.
-- Asist AI audio demo: synthetic speech, observed transcription and reproducibility links.
-- Experience with integration systems.
-- Technologies and LinkedIn / GitHub contact links.
+Experience at Clarika, Devecoop, Buenos Aires City Government, Gire, Mobile Computing and EXO. Education, complementary credentials and public contact links.
 
-## Development
+Online Retail / OpenSearch is the featured local proof of concept. VUCE/DAI, PulseBoard and Asist AI have short contextual descriptions only.
 
-Static HTML and CSS, with no dependencies, analytics or contact form. Open `index.html` in a browser, or serve this directory with a local HTTP server.
+## Preview
 
-Project details use native HTML `details` elements without JavaScript. The layout includes keyboard focus styles, a skip link, reduced-motion support and responsive breakpoints.
+Static HTML and CSS without build dependencies or analytics:
 
-## GitHub Pages
+```sh
+python3 -m http.server 18731 --bind 127.0.0.1
+```
 
-Publish the `main` branch from the repository root using **Settings → Pages → Deploy from a branch**. Target URL: https://fer-picu.github.io.
+Open http://127.0.0.1:18731. Includes responsive layouts, keyboard focus, a skip link, reduced motion and print styles.
 
-## Editorial scope
+## Publication and content
 
-No unverified employment dates, years of experience or production metrics are included. Asist AI links to its public repository and a recorded synthetic-input demo; PulseBoard remains in preparation. No employer source code or internal data is included.
+Target: `Fer-Picu/fer-picu.github.io`, `main`, root directory. Verify account and remote before pushing.
 
-Replace the preparation notices with verified repository and demo links when each project is ready. Add dates and measured outcomes only after verification.
+Descriptions use the resume and Fernando's corrections. Unconfirmed transition dates are omitted. Cloud Quest is named without implying AWS professional certification. No employer code, private documents, phone or street address is included. PoC metrics describe a local lab, not production.
