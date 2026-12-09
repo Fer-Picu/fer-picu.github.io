@@ -21,8 +21,10 @@ other authenticated account. No remote changes were made for this revision.
 
 December 9 revision: all six roles expanded. Fernando confirmed Docker at EXO,
 OpenShift/Kubernetes at Gire, AWS at the government and Clarika as a subsequent
-Tech Lead Backend role. Exact transition dates remain pending; the longer resume
-explicitly labels the Clarika start year an assumption. Those dates are omitted.
+Tech Lead Backend role. Fernando subsequently confirmed the transition: Devecoop
+ended in October 2025 and Clarika started in October 2025. This direct confirmation
+supersedes the assumption in the older resume. The Clarika end date/current status
+is not asserted by the page.
 Scrum/Jira at Mobile Computing were tentative and remain unassigned to that role.
 Cloud Quest, Scrum Master and Agile Coach use their resume names without invented
 issuers, IDs, dates or verification links.
