@@ -9,15 +9,15 @@ No phone number, street address or private resume file is included.
 Online Retail is the only detailed portfolio project. Its figures refer to the
 validated local lab run, not a hosted production service. Category classification
 is heuristic, and dashboard presentation still needs refinement. The repository
-link remains pending until publication under Fer-Picu is verified.
+link points to the verified Fer-Picu/poc-opensearch public repository.
 VUCE/DAI, PulseBoard and Asist AI have short contextual descriptions only.
 The former audio demonstration remains in Git but is no longer embedded.
 
 Preview: `python3 -m http.server 18731 --bind 127.0.0.1`
 
-Publishing is blocked by authentication: both the CLI and connector currently
-lack write permission to Fer-Picu/fer-picu.github.io. Do not publish under the
-other authenticated account. No remote changes were made for this revision.
+Published under Fer-Picu. The PoC repository is public and linked in both languages.
+English is served at en.html; Spanish at index.html. Both are static pages with
+a visible ES/EN selector and alternate-language metadata. Keep their content aligned.
 
 December 9 revision: all six roles expanded. Fernando confirmed Docker at EXO,
 OpenShift/Kubernetes at Gire, AWS at the government and Clarika as a subsequent
